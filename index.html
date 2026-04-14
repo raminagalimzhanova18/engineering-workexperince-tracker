@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(308%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(338%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EE%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#16147b">
+<meta name="description" content="Engineering &amp; Physics — Pre-University Tracker | deployed with HTMLaunch">
+<link rel="canonical" href="https://raminagalimzhanova18.github.io/engineering-workexperince-tracker/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Engineering &amp; Physics — Pre-University Tracker">
+<meta property="og:title" content="Engineering &amp; Physics — Pre-University Tracker">
+<meta property="og:description" content="Engineering &amp; Physics — Pre-University Tracker | deployed with HTMLaunch">
+<meta property="og:url" content="https://raminagalimzhanova18.github.io/engineering-workexperince-tracker/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Framinagalimzhanova18.github.io%2Fengineering-workexperince-tracker%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Engineering &amp; Physics — Pre-University Tracker">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Engineering &amp; Physics — Pre-University Tracker">
+<meta name="twitter:description" content="Engineering &amp; Physics — Pre-University Tracker | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Framinagalimzhanova18.github.io%2Fengineering-workexperince-tracker%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Engineering &amp; Physics — Pre-University Tracker">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering & Physics — Pre-University Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #080c14;
+    --surface: #0f1623;
+    --surface2: #151e2e;
+    --border: #1e2d45;
+    --border2: #243350;
+    --accent: #00d4ff;
+    --accent2: #ff6b35;
+    --accent3: #7fffb2;
+    --accent4: #ffd166;
+    --text: #e2ecff;
+    --text2: #a8bcdb;
+    --muted: #5a6e8a;
+    --open: #7fffb2;
+    --closed: #ff4d6d;
+    --rolling: #ffd166;
+    --unknown: #6b7fa3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:'DM Mono',monospace;min-height:100vh;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(0,212,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,.025) 1px,transparent 1px);background-size:44px 44px;pointer-events:none;z-index:0}
+  .page{max-width:1200px;margin:0 auto;padding:0 24px 80px;position:relative;z-index:1}
+
+  header{padding:52px 0 36px;position:relative;overflow:hidden;border-bottom:1px solid var(--border)}
+  header::after{content:'ENG/PHYS';position:absolute;right:-30px;top:50%;transform:translateY(-50%);font-family:'Syne',sans-serif;font-size:130px;font-weight:800;color:rgba(0,212,255,.035);letter-spacing:-4px;pointer-events:none;white-space:nowrap;user-select:none}
+  .tag-row{display:flex;align-items:center;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+  .tag{display:inline-block;font-size:10px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(0,212,255,.3);padding:3px 9px;border-radius:2px;background:rgba(0,212,255,.06)}
+  h1{font-family:'Syne',sans-serif;font-size:clamp(26px,5vw,50px);font-weight:800;line-height:1.05;letter-spacing:-1px;margin-bottom:10px}
+  h1 span{color:var(--accent)}
+  .subtitle{color:var(--text2);font-size:12.5px;max-width:560px;line-height:1.75}
+
+  .tab-bar{display:flex;gap:0;border-bottom:1px solid var(--border);overflow-x:auto}
+  .tab-btn{background:none;border:none;border-bottom:2px solid transparent;color:var(--muted);font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:16px 24px 14px;cursor:pointer;transition:all .15s;white-space:nowrap;margin-bottom:-1px;display:flex;align-items:center;gap:8px}
+  .tab-btn:hover{color:var(--text2)}
+  .tab-btn.active{color:var(--accent);border-bottom-color:var(--accent)}
+  .tab-count{background:rgba(0,212,255,.12);color:var(--accent);border-radius:2px;padding:1px 6px;font-size:10px}
+  .tab-btn.t2 .tab-count{background:rgba(255,107,53,.12);color:var(--accent2)}
+  .tab-btn.t2.active{color:var(--accent2);border-bottom-color:var(--accent2)}
+  .tab-btn.t3 .tab-count{background:rgba(127,255,178,.12);color:var(--accent3)}
+  .tab-btn.t3.active{color:var(--accent3);border-bottom-color:var(--accent3)}
+  .tab-panel{display:none;padding-top:28px}
+  .tab-panel.active{display:block}
+
+  .stats-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:28px}
+  .stat-card{background:var(--surface);border:1px solid var(--border);padding:14px 18px;border-radius:3px;position:relative;overflow:hidden}
+  .stat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
+  .s1::before{background:var(--accent)}.s2::before{background:var(--accent2)}.s3::before{background:var(--accent3)}.s4::before{background:var(--accent4)}
+  .stat-num{font-family:'Syne',sans-serif;font-size:26px;font-weight:800;line-height:1;margin-bottom:4px}
+  .stat-label{font-size:9.5px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+
+  .filter-bar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px;align-items:center}
+  .filter-label{font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-right:2px}
+  .filter-btn{background:var(--surface);border:1px solid var(--border);color:var(--muted);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;cursor:pointer;border-radius:2px;transition:all .15s}
+  .filter-btn:hover,.filter-btn.active{border-color:var(--accent);color:var(--accent);background:rgba(0,212,255,.07)}
+
+  .table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:4px;background:var(--surface)}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  thead{background:var(--surface2);border-bottom:1px solid var(--border2)}
+  th{font-size:9.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:11px 14px;text-align:left;white-space:nowrap}
+  tbody tr{border-bottom:1px solid var(--border);transition:background .12s}
+  tbody tr:last-child{border-bottom:none}
+  tbody tr:hover{background:rgba(0,212,255,.03)}
+  tbody tr.hidden{display:none}
+  td{padding:13px 14px;vertical-align:middle;line-height:1.4}
+
+  .co{display:flex;align-items:center;gap:10px}
+  .co-icon{width:30px;height:30px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;font-family:'Syne',sans-serif;flex-shrink:0;letter-spacing:-.5px}
+  .co-name{font-family:'Syne',sans-serif;font-weight:600;font-size:12.5px;color:var(--text);line-height:1.2}
+  .co-sub{font-size:10px;color:var(--muted);margin-top:1px}
+
+  .badge{display:inline-flex;align-items:center;gap:5px;font-size:9.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:2px;white-space:nowrap}
+  .badge::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor}
+  .b-open{color:var(--open);background:rgba(127,255,178,.08);border:1px solid rgba(127,255,178,.22)}
+  .b-closed{color:var(--closed);background:rgba(255,77,109,.08);border:1px solid rgba(255,77,109,.22)}
+  .b-rolling{color:var(--rolling);background:rgba(255,209,102,.08);border:1px solid rgba(255,209,102,.22)}
+  .b-unknown{color:var(--unknown);background:rgba(107,127,163,.08);border:1px solid rgba(107,127,163,.18)}
+  .b-annual{color:#a78bfa;background:rgba(167,139,250,.08);border:1px solid rgba(167,139,250,.22)}
+
+  .cat{display:inline-block;font-size:9px;padding:1px 6px;border-radius:2px;margin:1px 1px 0 0;letter-spacing:.06em;text-transform:uppercase}
+  .c-aero{background:rgba(0,212,255,.1);color:#00d4ff}
+  .c-mech{background:rgba(255,107,53,.1);color:#ff6b35}
+  .c-phys{background:rgba(127,255,178,.1);color:#7fffb2}
+  .c-elec{background:rgba(180,100,255,.1);color:#b464ff}
+  .c-energy{background:rgba(0,255,180,.1);color:#00ffb4}
+  .c-nuclear{background:rgba(255,80,80,.1);color:#ff5050}
+  .c-quantum{background:rgba(100,180,255,.1);color:#64b4ff}
+  .c-comp{background:rgba(255,220,80,.1);color:#ffdc50}
+  .c-space{background:rgba(180,80,255,.1);color:#b450ff}
+  .c-any{background:rgba(140,140,140,.1);color:#8a8a8a}
+
+  .diff{font-size:11px;color:var(--muted);letter-spacing:1px}
+  .diff .on{color:var(--accent4)}
+
+  .link-btn{display:inline-flex;align-items:center;gap:3px;font-size:10px;color:var(--accent);text-decoration:none;border:1px solid rgba(0,212,255,.22);padding:4px 10px;border-radius:2px;transition:all .14s;white-space:nowrap;background:rgba(0,212,255,.04)}
+  .link-btn:hover{background:rgba(0,212,255,.1);border-color:rgba(0,212,255,.45)}
+  .d-note{font-size:10px;color:var(--muted);margin-top:2px}
+
+  .info-box{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);padding:14px 18px;border-radius:0 3px 3px 0;margin-bottom:24px;font-size:12px;color:var(--text2);line-height:1.7}
+  .info-box.orange{border-left-color:var(--accent2)}
+  .info-box.green{border-left-color:var(--accent3)}
+
+  .prize{font-size:10px;padding:2px 7px;border-radius:2px;background:rgba(255,209,102,.1);color:var(--accent4);border:1px solid rgba(255,209,102,.22);white-space:normal;line-height:1.5;display:inline-block}
+
+  footer{margin-top:48px;padding-top:24px;border-top:1px solid var(--border);display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px}
+  .footer-note{font-size:11px;color:var(--muted);line-height:1.8;max-width:560px}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .legend-item{display:flex;align-items:center;gap:5px;font-size:10px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+  .ldot{width:6px;height:6px;border-radius:50%}
+
+  @keyframes rowIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  tbody tr{animation:rowIn .25s ease both}
+  tbody tr:nth-child(1){animation-delay:.02s}tbody tr:nth-child(2){animation-delay:.04s}tbody tr:nth-child(3){animation-delay:.06s}tbody tr:nth-child(4){animation-delay:.08s}tbody tr:nth-child(5){animation-delay:.10s}tbody tr:nth-child(6){animation-delay:.12s}tbody tr:nth-child(7){animation-delay:.14s}tbody tr:nth-child(8){animation-delay:.16s}tbody tr:nth-child(9){animation-delay:.18s}tbody tr:nth-child(10){animation-delay:.20s}tbody tr:nth-child(11){animation-delay:.22s}tbody tr:nth-child(12){animation-delay:.24s}tbody tr:nth-child(13){animation-delay:.26s}tbody tr:nth-child(14){animation-delay:.28s}tbody tr:nth-child(15){animation-delay:.30s}tbody tr:nth-child(16){animation-delay:.32s}tbody tr:nth-child(17){animation-delay:.34s}tbody tr:nth-child(18){animation-delay:.36s}
+
+  @media(max-width:768px){th:nth-child(5),td:nth-child(5){display:none}th:nth-child(4),td:nth-child(4){display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div class="tag-row">
+    <span class="tag">Pre-University · UK 2026</span>
+    <span class="tag" style="color:var(--accent2);border-color:rgba(255,107,53,.3);background:rgba(255,107,53,.06)">Engineering</span>
+    <span class="tag" style="color:var(--accent3);border-color:rgba(127,255,178,.3);background:rgba(127,255,178,.06)">Physics</span>
+  </div>
+  <h1>Work Experience &amp;<br><span>Competitions</span> Tracker</h1>
+  <p class="subtitle">Curated opportunities for Year 12 &amp; 13 students applying to engineering or physics. Programmes used by Imperial, Oxford and Cambridge applicants — verified against TSR, Imperial outreach pages &amp; company sites.</p>
+</header>
+
+<div class="tab-bar">
+  <button class="tab-btn active" data-tab="we">Work Experience <span class="tab-count" id="we-count">18</span></button>
+  <button class="tab-btn t2" data-tab="comp">Competitions <span class="tab-count t2">12</span></button>
+  <button class="tab-btn t3" data-tab="schol">Scholarships &amp; Awards <span class="tab-count t3">5</span></button>
+</div>
+
+<!-- ═══ TAB 1: WORK EXPERIENCE ═══ -->
+<div class="tab-panel active" id="tab-we">
+  <div class="info-box">
+    <strong style="color:var(--accent)">What do successful Imperial &amp; Oxbridge engineering applicants actually put on their UCAS?</strong><br>
+    Based on TSR threads and Imperial outreach data: BAE Systems taster weeks, Rolls-Royce placements, Smallpeice Trust residential courses, Nuffield Research Placements, Imperial's own Year 12 programme, Sutton Trust summer schools, and Springpod virtual experiences (Airbus, Siemens) are all commonly cited. Apply in Jan–Mar for summer programmes — they fill fast.
+  </div>
+  <div class="stats-row">
+    <div class="stat-card s1"><div class="stat-num" id="we-total">18</div><div class="stat-label">Programmes</div></div>
+    <div class="stat-card s2"><div class="stat-num" id="we-open">13</div><div class="stat-label">Open / Rolling</div></div>
+    <div class="stat-card s3"><div class="stat-num">4</div><div class="stat-label">Free / Widening Access</div></div>
+    <div class="stat-card s4"><div class="stat-num">Jul–Aug</div><div class="stat-label">Peak Season</div></div>
+  </div>
+  <div class="filter-bar">
+    <span class="filter-label">Filter:</span>
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="c-aero">Aerospace</button>
+    <button class="filter-btn" data-filter="c-phys">Physics</button>
+    <button class="filter-btn" data-filter="c-mech">Mechanical</button>
+    <button class="filter-btn" data-filter="c-elec">Electrical</button>
+    <button class="filter-btn" data-filter="c-energy">Energy</button>
+    <button class="filter-btn" data-filter="c-nuclear">Nuclear</button>
+    <button class="filter-btn" data-filter="c-quantum">Research / Quantum</button>
+  </div>
+  <div class="table-wrap">
+    <table><thead><tr><th>Organisation</th><th>Programme</th><th>Status</th><th>Format / Duration</th><th>Deadline / Dates</th><th>Apply</th></tr></thead>
+    <tbody id="we-body">
+
+    <tr data-cats="c-aero c-mech">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,80,160,.3);color:#4da6ff">BAE</div><div><div class="co-name">BAE Systems</div><div class="co-sub">Defence &amp; Aerospace</div></div></div></td>
+      <td><div><strong>Engineering Taster Week</strong></div><div style="margin-top:4px"><span class="cat c-aero">Aerospace</span><span class="cat c-mech">Mechanical</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1 week</span></td>
+      <td><div>July 2026</div><div class="d-note">Aged 16–18 · Real projects · Most-cited on UCAS</div></td>
+      <td><a class="link-btn" href="https://www.baesystems.com/en/careers/careers-in-the-uk/students-and-graduates/work-experience" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-mech c-aero c-energy">
+      <td><div class="co"><div class="co-icon" style="background:rgba(20,10,40,.8);color:#c8a96e">RR</div><div><div class="co-name">Rolls-Royce</div><div class="co-sub">Aerospace &amp; Power</div></div></div></td>
+      <td><div><strong>Work Experience Week</strong></div><div style="margin-top:4px"><span class="cat c-aero">Aerospace</span><span class="cat c-mech">Mechanical</span><span class="cat c-energy">Power</span></div></td>
+      <td><span class="badge b-rolling">Rolling</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1 week</span></td>
+      <td><div>Year-round</div><div class="d-note">Derby &amp; Bristol · Speculative via careers site</div></td>
+      <td><a class="link-btn" href="https://careers.rolls-royce.com/en/students-and-graduates/united-kingdom/work-experience" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-mech c-aero c-elec">
+      <td><div class="co"><div class="co-icon" style="background:rgba(255,107,53,.2);color:#ff6b35">SP</div><div><div class="co-name">Smallpeice Trust</div><div class="co-sub">Engineering Charity · Residential courses</div></div></div></td>
+      <td><div><strong>Residential Engineering Courses</strong></div><div style="margin-top:4px"><span class="cat c-mech">Mechanical</span><span class="cat c-aero">Aerospace</span><span class="cat c-elec">Electrical</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🏫 Residential · 4 days</span></td>
+      <td><div>Various 2026</div><div class="d-note">Ages 12–18 · Subsidised · Many BAE/industry-sponsored</div></td>
+      <td><a class="link-btn" href="https://www.smallpeicetrust.org.uk/courses" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-mech c-aero">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,60,140,.35);color:#5599ee">AIR</div><div><div class="co-name">Airbus × Springpod</div><div class="co-sub">Aerospace · Virtual</div></div></div></td>
+      <td><div>Aerospace Virtual Work Experience</div><div style="margin-top:4px"><span class="cat c-aero">Aerospace</span><span class="cat c-mech">Mechanical</span></div></td>
+      <td><span class="badge b-rolling">Rolling</span></td>
+      <td><span style="font-size:11px">💻 Virtual · 2 weeks</span></td>
+      <td><div>Year-round</div><div class="d-note">Via Springpod · Ages 13+ · Free</div></td>
+      <td><a class="link-btn" href="https://www.springpod.com/virtual-work-experience" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-elec c-mech">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,148,69,.2);color:#00c86e">SIE</div><div><div class="co-name">Siemens × Springpod</div><div class="co-sub">Technology &amp; Engineering · Virtual</div></div></div></td>
+      <td><div>Virtual Engineering Experience</div><div style="margin-top:4px"><span class="cat c-elec">Electrical</span><span class="cat c-mech">Mechanical</span></div></td>
+      <td><span class="badge b-rolling">Rolling</span></td>
+      <td><span style="font-size:11px">💻 Virtual · 2 weeks</span></td>
+      <td><div>Year-round</div><div class="d-note">Via Springpod · Ages 13+ · Free</div></td>
+      <td><a class="link-btn" href="https://www.springpod.com" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-mech c-elec c-aero">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,60,120,.3);color:#4488ff">IC</div><div><div class="co-name">Imperial College London</div><div class="co-sub">Eng · Physics · Materials · Maths</div></div></div></td>
+      <td><div><strong>Year 12 Work Experience Programme</strong></div><div style="margin-top:4px"><span class="cat c-mech">Mech Eng</span><span class="cat c-elec">Materials</span><span class="cat c-phys">Physics</span><span class="cat c-phys">Maths</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1 week · London</span></td>
+      <td><div>Decisions 6 May 2026</div><div class="d-note">State school only · Widening access criteria · Via Aspire system</div></td>
+      <td><a class="link-btn" href="https://www.imperial.ac.uk/be-inspired/schools-outreach/secondary-schools/summer-schools/work-experience/" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-quantum">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,48,120,.4);color:#6699ff">OX</div><div><div class="co-name">University of Oxford</div><div class="co-sub">Dept. of Physics</div></div></div></td>
+      <td><div><strong>Year 12 Physics Summer School</strong></div><div style="margin-top:4px"><span class="cat c-phys">Physics</span><span class="cat c-quantum">Research</span></div></td>
+      <td><span class="badge b-unknown">TBC 2026</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1 week · Oxford</span></td>
+      <td><div>Summer 2026</div><div class="d-note">Particle / laser / climate physics themes · Local priority</div></td>
+      <td><a class="link-btn" href="https://www.physics.ox.ac.uk/engage/schools/secondary-schools/summer-schools-and-work-experience" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-quantum">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,48,120,.4);color:#64b4ff">OX</div><div><div class="co-name">Oxford / NQCC</div><div class="co-sub">National Quantum Computing Centre</div></div></div></td>
+      <td><div><strong>NQCC Quantum Experience School</strong></div><div style="margin-top:4px"><span class="cat c-quantum">Quantum</span><span class="cat c-phys">Physics</span></div></td>
+      <td><span class="badge b-unknown">TBC 2026</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1 week</span></td>
+      <td><div>Summer 2026</div><div class="d-note">Quantum tech company visits + lab work · Funded by NQCC</div></td>
+      <td><a class="link-btn" href="https://www.physics.ox.ac.uk/engage/schools/secondary-schools/summer-schools-and-work-experience" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,48,120,.4);color:#6699ff">OX</div><div><div class="co-name">University of Oxford</div><div class="co-sub">UNIQ Programme</div></div></div></td>
+      <td><div>UNIQ Summer School — Physics / Engineering</div><div style="margin-top:4px"><span class="cat c-phys">Physics</span></div></td>
+      <td><span class="badge b-closed">Closed 2026</span></td>
+      <td><span style="font-size:11px">🏫 Residential · 1 week · Oxford</span></td>
+      <td><div>Apply Jan 2027</div><div class="d-note">State school · Free · Very competitive</div></td>
+      <td><a class="link-btn" href="https://www.ox.ac.uk/admissions/undergraduate/increasing-access/uniq" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-quantum">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,80,0,.3);color:#66cc66">UoN</div><div><div class="co-name">University of Nottingham</div><div class="co-sub">School of Physics</div></div></div></td>
+      <td><div>Year 12 Physics Work Experience Week</div><div style="margin-top:4px"><span class="cat c-phys">Physics</span><span class="cat c-quantum">Research</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1 week</span></td>
+      <td><div>6–10 July 2026</div><div class="d-note">Astronomy · Particle Theory · MRI · Ultracold Atoms</div></td>
+      <td><a class="link-btn" href="https://www.nottingham.ac.uk/physics/outreach/year-12-work-experience-programme-online-application.aspx" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-mech">
+      <td><div class="co"><div class="co-icon" style="background:rgba(120,0,80,.3);color:#dd66aa">UoY</div><div><div class="co-name">University of York</div><div class="co-sub">Physics, Eng &amp; Technology</div></div></div></td>
+      <td><div>Hybrid Physics &amp; Engineering Work Experience</div><div style="margin-top:4px"><span class="cat c-phys">Physics</span><span class="cat c-mech">Engineering</span></div></td>
+      <td><span class="badge b-closed">Closed 2026</span></td>
+      <td><span style="font-size:11px">🔀 Hybrid · 1 week</span></td>
+      <td><div>20–24 Jul 2026</div><div class="d-note">Apply Jan 2027 for next cycle</div></td>
+      <td><a class="link-btn" href="https://www.york.ac.uk/physics-engineering-technology/outreach/sixthform/work-experience/" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-mech c-elec c-energy">
+      <td><div class="co"><div class="co-icon" style="background:rgba(200,120,0,.2);color:#ffaa44">NRP</div><div><div class="co-name">Nuffield Foundation</div><div class="co-sub">Research Placements &amp; Experience</div></div></div></td>
+      <td><div><strong>STEM Research Placement (2-week) or Exploration (5-day)</strong></div><div style="margin-top:4px"><span class="cat c-phys">Physics</span><span class="cat c-mech">Engineering</span><span class="cat c-elec">STEM</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 2 weeks or 5 days</span></td>
+      <td><div>Apply Jan–Mar 2026</div><div class="d-note">Host org placement · CREST Award eligible · Via STEM Learning</div></td>
+      <td><a class="link-btn" href="https://www.stem.org.uk/nuffield-research-placements" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-quantum">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,80,160,.3);color:#66aaff">STFC</div><div><div class="co-name">STFC / UKRI National Laboratories</div><div class="co-sub">RAL · Daresbury · ISIS · Diamond</div></div></div></td>
+      <td><div><strong>Work Experience at National Labs</strong></div><div style="margin-top:4px"><span class="cat c-phys">Physics</span><span class="cat c-quantum">Research</span></div></td>
+      <td><span class="badge b-rolling">Rolling</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1–2 weeks</span></td>
+      <td><div>Year-round</div><div class="d-note">Rutherford Appleton Lab, Daresbury Lab, ISIS neutron source</div></td>
+      <td><a class="link-btn" href="https://www.ukri.org/councils/stfc/careers-and-training/" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr data-cats="c-energy c-mech">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,100,0,.3);color:#00cc44">bp</div><div><div class="co-name">bp</div><div class="co-sub">Energy &amp; Engineering</div></div></div></td>
+      <td><div>Discovery Week — Engineering Stream</div><div style="margin-top:4px"><span class="cat c-energy">Energy</span><span class="cat c-mech">Engineering</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🏢 In-person · 1 week</span></td>
+      <td><div>Summer 2026</div><div class="d-note">Female stream + Digital &amp; Tech stream also available</div></td>
+      <td><a class="link-btn" href="https://www.bp.com/en/global/corporate/careers/students-and-graduates.html" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-nuclear c-energy c-elec">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,80,160,.3);color:#44aaff">EDF</div><div><div class="co-name">EDF Energy</div><div class="co-sub">Nuclear &amp; Energy Engineering</div></div></div></td>
+      <td><div>Engineering Insight Programme</div><div style="margin-top:4px"><span class="cat c-nuclear">Nuclear</span><span class="cat c-energy">Energy</span><span class="cat c-elec">Electrical</span></div></td>
+      <td><span class="badge b-rolling">Rolling</span></td>
+      <td><span style="font-size:11px">🔀 Hybrid · Variable</span></td>
+      <td><div>Year-round</div><div class="d-note">Power station visits possible</div></td>
+      <td><a class="link-btn" href="https://www.edfenergy.com/careers/graduates-apprentices" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-mech c-elec">
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,200,120,.15);color:#00c878">I2S</div><div><div class="co-name">In2Science UK</div><div class="co-sub">Widening access · UCL partner · Free</div></div></div></td>
+      <td><div><strong>Free STEM Placement Programme</strong></div><div style="margin-top:4px"><span class="cat c-phys">Physics</span><span class="cat c-mech">Engineering</span><span class="cat c-elec">STEM</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🔀 Hybrid · Jul–Aug · Free</span></td>
+      <td><div>Apply Spring 2026</div><div class="d-note">Yr 12 · Low socioeconomic background · CREST eligible</div></td>
+      <td><a class="link-btn" href="https://in2scienceuk.org" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-quantum">
+      <td><div class="co"><div class="co-icon" style="background:rgba(160,80,0,.3);color:#ffaa44">ISC</div><div><div class="co-name">Isaac Physics (Cambridge)</div><div class="co-sub">Problem-solving platform + taster days</div></div></div></td>
+      <td><div>Student Mentoring &amp; In-person Taster Days</div><div style="margin-top:4px"><span class="cat c-phys">Physics</span></div></td>
+      <td><span class="badge b-rolling">Rolling</span></td>
+      <td><span style="font-size:11px">🔀 Hybrid · Variable · Free</span></td>
+      <td><div>Year-round</div><div class="d-note">Email contactus@isaacphysics.org to register interest</div></td>
+      <td><a class="link-btn" href="https://isaacphysics.org" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr data-cats="c-phys c-mech c-elec">
+      <td><div class="co"><div class="co-icon" style="background:rgba(180,60,0,.3);color:#ff8844">ST</div><div><div class="co-name">Sutton Trust</div><div class="co-sub">UK Summer Schools · Widening access · Free</div></div></div></td>
+      <td><div>UK Summer Schools — Engineering &amp; Physics</div><div style="margin-top:4px"><span class="cat c-phys">Physics</span><span class="cat c-mech">Engineering</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td><span style="font-size:11px">🏫 Residential · 1 week · Free</span></td>
+      <td><div>Apply Jan–Feb 2027</div><div class="d-note">State school · All costs covered including accommodation</div></td>
+      <td><a class="link-btn" href="https://www.suttontrust.com/our-programmes/summer-schools/" target="_blank">Apply →</a></td>
+    </tr>
+
+    </tbody></table>
+  </div>
+</div><!-- /tab-we -->
+
+
+<!-- ═══ TAB 2: COMPETITIONS ═══ -->
+<div class="tab-panel" id="tab-comp">
+  <div class="info-box orange">
+    <strong style="color:var(--accent2)">Why competitions are valued by admissions:</strong> Imperial engineering personal statements regularly cite BPhO medals, F1 in Schools nationals, and CanSat. Oxford physics interviews often reference BPhO Round 2 performance. A gold/silver at national level signals ability far beyond A-level — and most competitions are free to enter via your school.
+  </div>
+  <div class="stats-row">
+    <div class="stat-card s1"><div class="stat-num">12</div><div class="stat-label">Competitions</div></div>
+    <div class="stat-card s2"><div class="stat-num">10</div><div class="stat-label">Free to Enter</div></div>
+    <div class="stat-card s3"><div class="stat-num">5</div><div class="stat-label">Team-based</div></div>
+    <div class="stat-card s4"><div class="stat-num">Sep–Mar</div><div class="stat-label">Main Entry Window</div></div>
+  </div>
+  <div class="table-wrap">
+    <table><thead><tr><th>Competition</th><th>Category</th><th>Year Group</th><th>Difficulty</th><th>Dates 2026</th><th>Enter</th></tr></thead>
+    <tbody>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,80,160,.3);color:#66aaff">BPhO</div><div><div class="co-name">BPhO Round 0 → Round 2 → IPhO</div><div class="co-sub">bpho.org.uk · Free · Via school</div></div></div></td>
+      <td><span class="cat c-phys">Physics</span></td>
+      <td>Yr 12–13</td>
+      <td><span class="diff"><span class="on">★★★</span>★★</span></td>
+      <td><div>R0: Oct · R1: Nov · R2: Jan</div><div class="d-note">Top scorers → Oxford Training Camp → International IPhO (Colombia, Jul 2026)</div></td>
+      <td><a class="link-btn" href="https://www.bpho.org.uk" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,80,160,.3);color:#66aaff">SPC</div><div><div class="co-name">BPhO Senior Physics Challenge</div><div class="co-sub">bpho.org.uk · Free · Via school</div></div></div></td>
+      <td><span class="cat c-phys">Physics</span></td>
+      <td>Yr 12</td>
+      <td><span class="diff"><span class="on">★★</span>★★★</span></td>
+      <td><div>Autumn / Spring 2026</div><div class="d-note">1-hour paper · Good entry point to BPhO ecosystem</div></td>
+      <td><a class="link-btn" href="https://www.bpho.org.uk/Competitions/" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,60,160,.3);color:#5599ff">BAAO</div><div><div class="co-name">British Astronomy &amp; Astrophysics Olympiad</div><div class="co-sub">bpho.org.uk · Free · Via school</div></div></div></td>
+      <td><span class="cat c-phys">Physics</span><span class="cat c-space">Space</span></td>
+      <td>Yr 12–13</td>
+      <td><span class="diff"><span class="on">★★★</span>★★</span></td>
+      <td><div>January 2026</div><div class="d-note">Top students selected for international IOAA</div></td>
+      <td><a class="link-btn" href="https://www.bpho.org.uk/baao" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,0,180,.25);color:#4466ff">COMP</div><div><div class="co-name">BPhO Computational Physics Challenge</div><div class="co-sub">bpho.org.uk · Free · Weekly webinars</div></div></div></td>
+      <td><span class="cat c-phys">Physics</span><span class="cat c-comp">Coding</span></td>
+      <td>Yr 12–13</td>
+      <td><span class="diff"><span class="on">★★★</span>★★</span></td>
+      <td><div>Jan–Mar 2026 (weekly Thursdays 8pm)</div><div class="d-note">10-week webinar series · Programming in Python</div></td>
+      <td><a class="link-btn" href="https://www.bpho.org.uk/Competitions/" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(255,60,0,.25);color:#ff6030">F1S</div><div><div class="co-name">F1 in Schools</div><div class="co-sub">f1inschools.co.uk · Team competition</div></div></div></td>
+      <td><span class="cat c-mech">Mechanical</span><span class="cat c-aero">Aerodynamics</span></td>
+      <td>Yr 7–13</td>
+      <td><span class="diff"><span class="on">★★★</span>★★</span></td>
+      <td><div>Sep 2025 – Jun 2026</div><div class="d-note">Teams 3–6 · CAD / CFD / CNC manufacture · World Finals Singapore</div></td>
+      <td><a class="link-btn" href="https://www.f1inschools.co.uk" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,100,200,.25);color:#44aaff">CSAT</div><div><div class="co-name">CanSat (ESA / UK Space Agency)</div><div class="co-sub">UK CanSat · Teams of 3–6</div></div></div></td>
+      <td><span class="cat c-space">Space</span><span class="cat c-elec">Electronics</span><span class="cat c-mech">Engineering</span></td>
+      <td>Yr 10–13</td>
+      <td><span class="diff"><span class="on">★★★★</span>★</span></td>
+      <td><div>Sep 2025 – Apr 2026</div><div class="d-note">Mini satellite in a can · UK winner → European CanSat · Rocket launch events</div></td>
+      <td><a class="link-btn" href="https://www.ukspace.org/cansat" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(180,60,200,.2);color:#cc66ff">APi</div><div><div class="co-name">Astro Pi Challenge (ESA + Raspberry Pi)</div><div class="co-sub">astro-pi.org · Teams or solo</div></div></div></td>
+      <td><span class="cat c-space">Space</span><span class="cat c-comp">Coding</span><span class="cat c-phys">Physics</span></td>
+      <td>Up to age 19</td>
+      <td><span class="diff"><span class="on">★★</span>★★★</span></td>
+      <td><div>Oct 2025 – Feb 2026</div><div class="d-note">Code runs on ISS · Mission Zero (easy) or Mission Space Lab (advanced)</div></td>
+      <td><a class="link-btn" href="https://astro-pi.org" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,200,100,.15);color:#00cc88">BBF</div><div><div class="co-name">Big Bang Competition (GSK)</div><div class="co-sub">thebigbangfair.co.uk · National STEM fair</div></div></div></td>
+      <td><span class="cat c-any">Any STEM</span></td>
+      <td>Yr 7–13</td>
+      <td><span class="diff"><span class="on">★★★</span>★★</span></td>
+      <td><div>Sep 2025 – Mar 2026</div><div class="d-note">£20,000+ in prizes · GSK Young Engineer of the Year title</div></td>
+      <td><a class="link-btn" href="https://www.thebigbangfair.co.uk/competition" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(255,80,80,.2);color:#ff6060">IME</div><div><div class="co-name">IMechE Design Challenge</div><div class="co-sub">imeche.org · School &amp; UTC teams</div></div></div></td>
+      <td><span class="cat c-mech">Mechanical</span></td>
+      <td>Yr 12–13 / UTC</td>
+      <td><span class="diff"><span class="on">★★★★</span>★</span></td>
+      <td><div>Jan – Jun 2026</div><div class="d-note">2026 challenge: pipe-climbing device · Regionals → London final at IMechE HQ</div></td>
+      <td><a class="link-btn" href="https://www.imeche.org/events/challenges/design-challenge" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(255,180,0,.2);color:#ffb400">TT</div><div><div class="co-name">TeenTech Awards</div><div class="co-sub">teentech.com · Innovation challenge</div></div></div></td>
+      <td><span class="cat c-mech">Engineering</span><span class="cat c-comp">Tech</span></td>
+      <td>Yr 7–13</td>
+      <td><span class="diff"><span class="on">★★</span>★★★</span></td>
+      <td><div>Sep 2025 – Feb 2026</div><div class="d-note">Real-world problem solving · Teams of up to 3</div></td>
+      <td><a class="link-btn" href="https://www.teentech.com/awards" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,180,180,.2);color:#00cccc">LR4</div><div><div class="co-name">Land Rover 4×4 in Schools</div><div class="co-sub">4x4inschools.co.uk · Design &amp; race</div></div></div></td>
+      <td><span class="cat c-mech">Mechanical</span><span class="cat c-elec">Electrical</span></td>
+      <td>Yr 11–13</td>
+      <td><span class="diff"><span class="on">★★★</span>★★</span></td>
+      <td><div>2025–26 season open</div><div class="d-note">Design, build &amp; race a remote-controlled 4×4</div></td>
+      <td><a class="link-btn" href="https://www.4x4inschools.co.uk" target="_blank">Enter →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(80,180,80,.2);color:#66cc66">SMT</div><div><div class="co-name">Samsung Solve for Tomorrow</div><div class="co-sub">samsungsolvefortomorrow.co.uk</div></div></div></td>
+      <td><span class="cat c-any">Any STEM</span><span class="cat c-comp">Tech</span></td>
+      <td>Yr 7–13</td>
+      <td><span class="diff"><span class="on">★★</span>★★★</span></td>
+      <td><div>Reg. closes Feb 2026</div><div class="d-note">Design thinking · Free Imagination Toolbox · 500 free teacher packs</div></td>
+      <td><a class="link-btn" href="https://www.samsungsolvefortomorrow.co.uk" target="_blank">Enter →</a></td>
+    </tr>
+
+    </tbody></table>
+  </div>
+</div><!-- /tab-comp -->
+
+
+<!-- ═══ TAB 3: SCHOLARSHIPS ═══ -->
+<div class="tab-panel" id="tab-schol">
+  <div class="info-box green">
+    <strong style="color:var(--accent3)">Scholarships vs. competitions:</strong> These longer-term programmes combine mentoring, funding and often guaranteed work experience. The <strong>Arkwright Scholarship</strong> is specifically for Year 11 students transitioning to sixth form and is regularly cited by admissions tutors as evidence of engineering potential. The <strong>Engineering Education Scheme</strong> is a 6-month industry project — arguably the most substantive pre-uni engineering credential you can get.
+  </div>
+  <div class="stats-row">
+    <div class="stat-card s1"><div class="stat-num">5</div><div class="stat-label">Programmes</div></div>
+    <div class="stat-card s2"><div class="stat-num">3</div><div class="stat-label">Pre-Uni Eligible</div></div>
+    <div class="stat-card s3"><div class="stat-num">£600+</div><div class="stat-label">Typical Bursary</div></div>
+    <div class="stat-card s4"><div class="stat-num">Yr 11</div><div class="stat-label">Arkwright Entry</div></div>
+  </div>
+  <div class="table-wrap">
+    <table><thead><tr><th>Organisation</th><th>Programme</th><th>Status</th><th>Eligibility</th><th>Key Benefits</th><th>Info</th></tr></thead>
+    <tbody>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(255,140,0,.25);color:#ffaa00">ARK</div><div><div class="co-name">Arkwright Engineering Scholarship</div><div class="co-sub">arkwright.org.uk · Smallpeice Trust</div></div></div></td>
+      <td><div><strong>2-year Engineering Scholarship</strong></div><div style="margin-top:4px"><span class="cat c-mech">Engineering</span><span class="cat c-elec">Tech</span><span class="cat c-mech">Design</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td>Year 11 (Eng/Wales) · S4 (Scotland) · Via school nomination</td>
+      <td><span class="prize">£600 bursary + £400 to school + industry mentor + work experience match · Highly regarded by top engineering admissions</span></td>
+      <td><a class="link-btn" href="https://www.arkwright.org.uk" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,60,180,.3);color:#5577ff">EES</div><div><div class="co-name">Engineering Education Scheme (EES)</div><div class="co-sub">etrust.org.uk · Industry project</div></div></div></td>
+      <td><div><strong>Real Engineering Problem — 6-Month Industry Project</strong></div><div style="margin-top:4px"><span class="cat c-mech">Mechanical</span><span class="cat c-elec">Electrical</span><span class="cat c-any">Any Eng.</span></div></td>
+      <td><span class="badge b-annual">Annual · Sep–Mar</span></td>
+      <td>Year 12 · Any UK school · Teams of 4 · Assigned company mentor</td>
+      <td><span class="prize">6-month real industry challenge · Presentation at national event · Strong UCAS credential</span></td>
+      <td><a class="link-btn" href="https://www.etrust.org.uk/the-engineering-education-scheme" target="_blank">Apply →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,200,120,.15);color:#00c878">GiE</div><div><div class="co-name">UKESF Girls into Electronics</div><div class="co-sub">ukesf.org · Supported by Apple · Free</div></div></div></td>
+      <td><div>1-day University Taster Event</div><div style="margin-top:4px"><span class="cat c-elec">Electronics</span></div></td>
+      <td><span class="badge b-open">Open</span></td>
+      <td>Female students · Pre-uni · 15 UK partner universities</td>
+      <td><span class="prize">Free · Imperial, Cambridge, Manchester, Edinburgh, Bristol, Southampton &amp; more · Jun–Jul 2026 · Apple engineer talks + hands-on microcontroller work</span></td>
+      <td><a class="link-btn" href="https://www.ukesf.org/girls-into-electronics" target="_blank">Register →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(0,80,200,.25);color:#4499ff">UKESF</div><div><div class="co-name">UKESF Scholarship Scheme</div><div class="co-sub">ukesf.org · For undergrads (apply in 1st/2nd yr)</div></div></div></td>
+      <td><div>Electronics Engineering Scholarship + Paid Placement</div><div style="margin-top:4px"><span class="cat c-elec">Electronics</span><span class="cat c-mech">Engineering</span></div></td>
+      <td><span class="badge b-annual">Apply Sep 2026</span></td>
+      <td>1st–3rd year undergrad · EEE degree · Home student · 60%+ average</td>
+      <td><span class="prize">£1,000/yr bursary + 8–52 weeks paid placement · Companies: ARM, Rolls-Royce, Leonardo, Thales, Renesas and 100+ others</span></td>
+      <td><a class="link-btn" href="https://www.ukesf.org/scholarship-scheme" target="_blank">Info →</a></td>
+    </tr>
+
+    <tr>
+      <td><div class="co"><div class="co-icon" style="background:rgba(140,60,200,.2);color:#cc66ff">RAEng</div><div><div class="co-name">Royal Academy of Engineering</div><div class="co-sub">raeng.org.uk · Multiple programmes</div></div></div></td>
+      <td><div>Schools Outreach · Bursaries · Ingenious Grants</div><div style="margin-top:4px"><span class="cat c-any">Any Eng.</span></div></td>
+      <td><span class="badge b-rolling">Rolling</span></td>
+      <td>Varies by programme · UK students &amp; teachers</td>
+      <td><span class="prize">Multiple awards, bursaries and events for aspiring engineers · Engineering Leaders Scholarship for undergrads</span></td>
+      <td><a class="link-btn" href="https://www.raeng.org.uk/education" target="_blank">Info →</a></td>
+    </tr>
+
+    </tbody></table>
+  </div>
+</div><!-- /tab-schol -->
+
+<footer>
+  <div class="footer-note">Deadlines change — always verify directly with the provider. Sources: BAE Systems, Rolls-Royce, Imperial College London, BPhO, Nuffield Foundation, STFC, UKESF, Arkwright Trust, The Student Room (TSR) Imperial applicant threads. Last updated April 2026.</div>
+  <div class="legend">
+    <div class="legend-item"><div class="ldot" style="background:var(--open)"></div>Open</div>
+    <div class="legend-item"><div class="ldot" style="background:var(--rolling)"></div>Rolling</div>
+    <div class="legend-item"><div class="ldot" style="background:var(--closed)"></div>Closed</div>
+    <div class="legend-item"><div class="ldot" style="background:var(--unknown)"></div>TBC</div>
+    <div class="legend-item"><div class="ldot" style="background:#a78bfa"></div>Annual</div>
+  </div>
+</footer>
+
+</div>
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      const rows = document.querySelectorAll('#we-body tr');
+      let vis = 0, open = 0;
+      rows.forEach(row => {
+        const cats = row.dataset.cats || '';
+        const show = f === 'all' || cats.includes(f);
+        row.classList.toggle('hidden', !show);
+        if (show) { vis++; const b = row.querySelector('.badge'); if (b && (b.classList.contains('b-open') || b.classList.contains('b-rolling'))) open++; }
+      });
+      document.getElementById('we-total').textContent = vis;
+      document.getElementById('we-open').textContent = open;
+    });
+  });
+</script>
+</body>
+</html>
